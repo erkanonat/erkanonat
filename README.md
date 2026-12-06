@@ -7,6 +7,4 @@ I write about software, AI , DevOps/SRE and Book reviews and other personal thou
 
 [Website](https://erkanonat.com) · [LinkedIn](https://www.linkedin.com/in/erkanonat)
 
-<img src="./github-metrics.svg" alt="GitHub metrics" />
-
 </div>
