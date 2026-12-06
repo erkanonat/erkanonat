@@ -2,8 +2,8 @@
 
 ### Hi, I'm Erkan 👋
 
-Senior Software Engineer building conversational AI and agents.
-I write about software, AI and DevOps at **[erkanonat.com](https://erkanonat.com)**.
+Senior Software Engineer building Software , System Design, AI engineering systems.
+I write about software, AI , DevOps/SRE and Book reviews and other personal thoughts at **[erkanonat.com](https://erkanonat.com)**.
 
 [Website](https://erkanonat.com) · [LinkedIn](https://www.linkedin.com/in/erkanonat)
 
