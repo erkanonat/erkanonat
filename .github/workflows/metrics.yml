@@ -15,7 +15,7 @@ jobs:
           user: erkanonat
           template: classic
           filename: github-metrics.svg
-          base: header, activity, community, repositories, metadata
+          base: header, community, repositories, metadata
           config_timezone: Europe/Istanbul
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
